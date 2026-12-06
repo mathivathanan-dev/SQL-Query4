@@ -1,0 +1,128 @@
+﻿<Window x:Class="BikeService.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Create Account"
+        Height="750"
+        Width="1200"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#0B1220">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="500"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    Margin="40">
+
+            <TextBlock Text="BIKE SERVICE"
+                       FontSize="38"
+                       FontWeight="Bold"
+                       Foreground="White"
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="MANAGEMENT SYSTEM"
+                       FontSize="20"
+                       Foreground="#3B82F6"
+                       FontWeight="SemiBold"
+                       HorizontalAlignment="Center"
+                       Margin="0,5,0,25"/>
+
+            <TextBlock Text="Manage your bike service business"
+                       FontSize="18"
+                       Foreground="#94A3B8"
+                       HorizontalAlignment="Center"/>
+
+        </StackPanel>
+
+        <Border Grid.Column="1"
+                Background="#111C2E"
+                CornerRadius="18"
+                Margin="25"
+                Padding="35">
+
+            <StackPanel VerticalAlignment="Center">
+
+                <TextBlock Text="Create Account"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           Margin="0,0,0,8"/>
+
+                <TextBlock Text="Register to get started"
+                           FontSize="14"
+                           Foreground="#94A3B8"
+                           Margin="0,0,0,25"/>
+
+                <TextBlock Text="Full Name"
+                           Foreground="White"
+                           Margin="0,5"/>
+
+                <TextBox x:Name="txtName"
+                         Height="38"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Phone Number"
+                           Foreground="White"
+                           Margin="0,12,0,5"/>
+
+                <TextBox x:Name="txtPhone"
+                         Height="38"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Email Address"
+                           Foreground="White"
+                           Margin="0,12,0,5"/>
+
+                <TextBox x:Name="txtEmail"
+                         Height="38"
+                         FontSize="15"
+                         Padding="8"/>
+
+                <TextBlock Text="Password"
+                           Foreground="White"
+                           Margin="0,12,0,5"/>
+
+                <PasswordBox x:Name="txtPassword"
+                             Height="38"
+                             FontSize="15"
+                             Padding="8"/>
+
+                <TextBlock Text="Confirm Password"
+                           Foreground="White"
+                           Margin="0,12,0,5"/>
+
+                <PasswordBox x:Name="txtConfirmPassword"
+                             Height="38"
+                             FontSize="15"
+                             Padding="8"/>
+
+                <Button Content="CREATE ACCOUNT"
+                        Height="45"
+                        Margin="0,25,0,12"
+                        Background="#3B82F6"
+                        Foreground="White"
+                        FontWeight="Bold"
+                        FontSize="15"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="RegisterButton_Click"/>
+
+                <Button Content="Back to Login"
+                        Height="38"
+                        Background="Transparent"
+                        Foreground="#94A3B8"
+                        BorderThickness="0"
+                        Cursor="Hand"
+                        Click="BackToLogin_Click"/>
+
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
